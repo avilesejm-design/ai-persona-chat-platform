@@ -1,26 +1,18 @@
-# AI Persona Chat | Interactive Learning Experience 🎭
+# AI Persona Chat: role-play conversations for learning
 
-This platform is a specialized **L&D (Learning & Development)** tool where users interact with historical identities or specific pedagogical profiles (Personas) powered by AI.
+[![Watch the demo](https://img.youtube.com/vi/otf8k-JAFSg/maxresdefault.jpg)](https://www.youtube.com/watch?v=otf8k-JAFSg)
 
-## 📽️ Project Demo
+**▶ [Watch the video demo](https://www.youtube.com/watch?v=otf8k-JAFSg)**
 
-[![Watch the AI Persona Chat Demo](https://img.youtube.com/vi/otf8k-JAFSg/maxresdefault.jpg)](https://www.youtube.com/watch?v=otf8k-JAFSg)
+Learners pick a historical figure or a pedagogical profile and hold a conversation with it. The prompt keeps the model in character for the whole conversation instead of slipping back into a generic assistant.
 
-> **Click the image above to watch the tool in action.** > This demo showcases seamless identity switching and a UI/UX designed specifically to maximize student engagement and immersion.
+## Learning design
+- **Role-play as practice.** Switching personas changes tone and perspective, so learners practise questioning, argument and language in context.
+- **A distraction-free interface** that keeps attention on the dialogue.
+- **Persona definitions as data** (JSON schemas), so new characters can be added without changing code.
 
----
-
-## 🎯 UX & L&D Strategy
-The design focus is on **pedagogical immersion**:
-- **Identity Switching:** Enables users to shift conversation tones to practice different learning scenarios and role-playing.
-- **Lean Interface:** A minimalist UI that removes distractions, focusing entirely on reflective dialogue.
-- **Dark Mode UI:** A modern aesthetic designed to reduce visual fatigue during extended learning sessions.
-
-## ⚙️ Technical Architecture (Private Source)
-To protect proprietary pedagogical logic and business intellectual property, the backend source code remains private.
-- **Frontend:** Built with native HTML5 and CSS3 (Lean Code approach).
-- **Backend:** Secure Node.js environment managing prompt engineering and LLM integration.
-- **Data:** Architecture based on custom JSON schemas for persona definition and behavior.
+## Built with
+HTML/CSS front end · Node.js back end handling prompt design and the LLM integration. The back-end source is private; this repository contains the front end.
 
 ---
-**Interested in a full implementation or a technical deep-dive?** Contact me to schedule a backend demo or discuss custom integrations.
+Part of [Eleazar Avilés's portfolio](https://github.com/avilesejm-design): learning experience design and EdTech.
